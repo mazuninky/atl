@@ -42,7 +42,7 @@ jobs:
           persist-credentials: false
 
       - name: Install dq
-        uses: mazuninky/setup-dq@9d3b8b9aa65ff4428e780cecb4d9653663feb4af # v1.0.0
+        uses: mazuninky/setup-dq@faa0bad33e4a669f9587839e5428b46ec29ae901 # v1.1.0
         with:
           version: ${{ env.DQ_VERSION }}
 
